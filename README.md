@@ -9,8 +9,8 @@ Use Python 3.11 or newer with the pinned dependencies below. The calculations we
 From the root of the Overleaf source bundle or the extracted code bundle, run
 
 ```sh
-python -m pip install -r code/requirements.txt
-python code/reproduce.py
+python -m pip install -r requirements.txt
+python reproduce.py
 ```
 
 On macOS and Linux, use `python3` if `python` is unavailable. The run performs the manufactured-solution and sine-mode tests, the static check, the grid and time-step study, the full gust sweep, and the damping and feedback sensitivity analysis. The script generates all outputs without internet access after dependency installation.
